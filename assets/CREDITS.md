@@ -1,5 +1,9 @@
 # Profile artwork
 
+**Current release:** [KUMKBUT artwork and Simple Icons credits](final/SIMPLE-ICONS-CREDITS.md).
+The Stage 4/4.1 release descriptions below are historical. The final README
+uses the approved KUMKBUT banner, fastfetch and eight Simple Icons marks.
+
 These credits also apply to the photographs and icons in the preview PNGs.
 Keep this file with the assets and link to it when embedding the artwork.
 

@@ -1,12 +1,38 @@
-# Only approved artwork belongs in the production repository.
+# Only approved production artwork belongs in the repository.
 /assets/banners/*
-!/assets/banners/industrial-landscape.webp
-# Stage 4.1: text-only technology lists; preserve all logo concepts locally.
 /assets/icons/
+/assets/refinement/
+/docs/refinement/
+
+# Keep non-selected Stage 5.2 artwork and sources locally.
+/assets/final/*
+!/assets/final/industrial-kumkbut.webp
+!/assets/final/fastfetch.png
+!/assets/final/fastfetch.svg
+!/assets/final/*-dark.png
+!/assets/final/*-light.png
+!/assets/final/heading-*.svg
+!/assets/final/linux.svg
+!/assets/final/bots.svg
+!/assets/final/thermal.svg
+!/assets/final/software.svg
+!/assets/final/SIMPLE-ICONS-CREDITS.md
+!/assets/final/sources.json
+!/assets/final/sources/
+/assets/final/sources/*
+!/assets/final/sources/si-*.svg
+!/assets/final/sources/arch_small.txt
+!/assets/final/sources/FASTFETCH-LICENSE.txt
+!/assets/final/sources/SIMPLE-ICONS-LICENSE.md
+!/assets/final/sources/simple-icons-selected.json
 
 # Local renders and historical concepts stay on disk.
 /preview/*
 !/preview/README.md
+/scripts/compare-refinement.py
+/scripts/polish-profile.py
+/scripts/prepare-refinement.py
+/scripts/refine-profile.mjs
 /node_modules/
 /.cache/
 /tmp/

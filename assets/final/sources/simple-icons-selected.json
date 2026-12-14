@@ -1,0 +1,64 @@
+[
+  {
+    "title": "Rust",
+    "slug": "rust",
+    "hex": "000000",
+    "source": "https://www.rust-lang.org",
+    "guidelines": "https://www.rust-lang.org/policies/media-guide",
+    "license": {
+      "type": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "title": "Python",
+    "slug": "python",
+    "hex": "3776AB",
+    "source": "https://www.python.org/community/logos/",
+    "guidelines": "https://www.python.org/community/logos/"
+  },
+  {
+    "title": "TypeScript",
+    "slug": "typescript",
+    "hex": "3178C6",
+    "source": "https://www.typescriptlang.org/branding",
+    "guidelines": "https://www.typescriptlang.org/branding"
+  },
+  {
+    "title": "Arch Linux",
+    "slug": "archlinux",
+    "hex": "1793D1",
+    "source": "https://www.archlinux.org/art",
+    "guidelines": "https://wiki.archlinux.org/index.php/DeveloperWiki:TrademarkPolicy#Logo_Usage_Guidelines"
+  },
+  {
+    "title": "Docker",
+    "slug": "docker",
+    "hex": "6172FF",
+    "source": "https://www.docker.com/company/newsroom/media-resources/",
+    "guidelines": "https://www.docker.com/company/newsroom/media-resources/"
+  },
+  {
+    "title": "Git",
+    "slug": "git",
+    "hex": "F03C2E",
+    "source": "https://git-scm.com/community/logos",
+    "license": {
+      "type": "CC-BY-3.0"
+    }
+  },
+  {
+    "title": "Neovim",
+    "slug": "neovim",
+    "hex": "57A143",
+    "source": "https://neovim.io",
+    "license": {
+      "type": "CC-BY-SA-3.0"
+    }
+  },
+  {
+    "title": "Zsh",
+    "slug": "zsh",
+    "hex": "F15A24",
+    "source": "https://github.com/Zsh-art/logo/blob/17617f2f6c70c65943a48745c91d997e7561f19d/svg/white_logomark.svg"
+  }
+]

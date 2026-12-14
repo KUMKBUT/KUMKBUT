@@ -1,41 +1,45 @@
-![iNJiR — industrial landscape at dusk](assets/banners/industrial-landscape.webp)
+![KUMKBUT — industrial landscape at dusk](assets/final/industrial-kumkbut.webp)
 
-Linux · DevOps learning · Automation · Thermal Engineering
+Linux · Automation · Thermal Engineering
 
 ## About me
 
-I'm a thermal engineering student interested in Linux, software development and infrastructure. I build Telegram bots, automate technical workflows and explore how programming can solve engineering problems. Currently learning DevOps and containerization.
+<img align="right" src="assets/final/fastfetch.png" width="320" height="200" alt="KUMKBUT's workspace — OS: Arch Linux; compositor: niri; display protocol: Wayland; shell: Zsh; terminal: Alacritty; editor: Neovim.">
 
-[<img src="assets/animations/heat-static.svg" width="320" height="208" alt="Python heat calculation: 2 kg/s of water cooling from 80 to 65 °C delivers approximately 125.4 kW. View the animated version.">](assets/animations/heat.svg)
+I'm a thermal engineering student and Linux enthusiast interested in software development and infrastructure.
 
-## Languages & Tools
+- Learning DevOps and containerization.
+- Building Telegram bots and automation tools.
+- Exploring engineering calculations and numerical modeling.
+- Daily driving Arch Linux.
 
-### Languages
+<br clear="all">
 
-Rust · Python · TypeScript
+## <img src="assets/final/heading-tools.svg" width="18" height="18" alt=""> Languages & Tools
 
-### Environment & Infrastructure
+<p align="center">Programming languages</p>
 
-Arch Linux · Docker® software · Git · Neovim · Zsh
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/final/rust-dark.png"><img src="assets/final/rust-light.png" width="56" height="84" alt="Rust"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/final/python-dark.png"><img src="assets/final/python-light.png" width="56" height="84" alt="Python"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/final/typescript-dark.png"><img src="assets/final/typescript-light.png" width="56" height="84" alt="TypeScript"></picture>
+</p>
 
-My desktop runs niri on Wayland.
+<p align="center">Environment & Infrastructure</p>
 
-## What I work on
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/final/arch-dark.png"><img src="assets/final/arch-light.png" width="56" height="84" alt="Arch Linux"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/final/docker-dark.png"><img src="assets/final/docker-light.png" width="56" height="84" alt="Docker software"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/final/git-dark.png"><img src="assets/final/git-light.png" width="56" height="84" alt="Git"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/final/neovim-dark.png"><img src="assets/final/neovim-light.png" width="56" height="84" alt="Neovim"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/final/zsh-dark.png"><img src="assets/final/zsh-light.png" width="56" height="84" alt="Zsh"></picture>
+</p>
 
-### Linux & DevOps
+## <img src="assets/final/heading-work.svg" width="18" height="18" alt=""> What I work on
 
-Exploring Linux environments, containers, system configuration and infrastructure automation.
+- <img src="assets/final/linux.svg" width="16" height="16" alt=""> **Linux & DevOps** — Infrastructure and containers.
+- <img src="assets/final/bots.svg" width="16" height="16" alt=""> **Telegram Bots** — Services and integrations.
+- <img src="assets/final/thermal.svg" width="16" height="16" alt=""> **Thermal Engineering** — Heat supply and numerical models.
+- <img src="assets/final/software.svg" width="16" height="16" alt=""> **Software & Automation** — CLI and engineering tools.
 
-### Telegram Bots
-
-Bot development, integrations and workflow automation.
-
-### Thermal Engineering
-
-Heat supply, thermal calculations, numerical modeling and engineering software.
-
-### Software & Automation
-
-CLI utilities, technical tools and practical applications.
-
-[Artwork credits and licenses](assets/CREDITS.md)
+<sub>[Artwork credits and licenses](assets/final/SIMPLE-ICONS-CREDITS.md)</sub>

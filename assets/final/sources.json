@@ -1,0 +1,66 @@
+{
+  "arch_small.txt": {
+    "url": "https://raw.githubusercontent.com/fastfetch-cli/fastfetch/0bff20ac6d597b06055d1557b01e0bafe9cfd967/src/logo/ascii/a/arch_small.txt",
+    "sha256": "45be6cc94e49032764acde26fde0729da295a6a699a4ad4de71bc21b9624ad98"
+  },
+  "FASTFETCH-LICENSE.txt": {
+    "url": "https://raw.githubusercontent.com/fastfetch-cli/fastfetch/0bff20ac6d597b06055d1557b01e0bafe9cfd967/LICENSE",
+    "sha256": "f30fab2451411172d78522346e91eae63ef1ea11c3487bc9acd0a68acd8c9571"
+  },
+  "si-rust.svg": {
+    "url": "https://registry.npmjs.org/simple-icons/-/simple-icons-16.41.0.tgz",
+    "archiveMember": "package/icons/rust.svg",
+    "archiveSha256": "1c3449241d3069e6cdb778f64477ac7e4ebc5fff3e315a46b06d5386eceb42c1",
+    "sha256": "95a291d8887610d103704adcc5c5f2cbfa4c80a96f8e72b00531d5691beb67a8",
+    "hex": "000000"
+  },
+  "si-python.svg": {
+    "url": "https://registry.npmjs.org/simple-icons/-/simple-icons-16.41.0.tgz",
+    "archiveMember": "package/icons/python.svg",
+    "archiveSha256": "1c3449241d3069e6cdb778f64477ac7e4ebc5fff3e315a46b06d5386eceb42c1",
+    "sha256": "a90c00fd441482b4867ad5d7fa68db56aab4891f1b1e6879fe1ea3b355cf378f",
+    "hex": "3776AB"
+  },
+  "si-typescript.svg": {
+    "url": "https://registry.npmjs.org/simple-icons/-/simple-icons-16.41.0.tgz",
+    "archiveMember": "package/icons/typescript.svg",
+    "archiveSha256": "1c3449241d3069e6cdb778f64477ac7e4ebc5fff3e315a46b06d5386eceb42c1",
+    "sha256": "7f023e8d1e767370306ec9437d2de5d5af97491d6208dd7799a3808a7c10a36a",
+    "hex": "3178C6"
+  },
+  "si-archlinux.svg": {
+    "url": "https://registry.npmjs.org/simple-icons/-/simple-icons-16.41.0.tgz",
+    "archiveMember": "package/icons/archlinux.svg",
+    "archiveSha256": "1c3449241d3069e6cdb778f64477ac7e4ebc5fff3e315a46b06d5386eceb42c1",
+    "sha256": "2b1d26b4a1194c40dc068b2aba4b3a5f9ea83b6a8f1da04c229d03fe80308bfa",
+    "hex": "1793D1"
+  },
+  "si-docker.svg": {
+    "url": "https://registry.npmjs.org/simple-icons/-/simple-icons-16.41.0.tgz",
+    "archiveMember": "package/icons/docker.svg",
+    "archiveSha256": "1c3449241d3069e6cdb778f64477ac7e4ebc5fff3e315a46b06d5386eceb42c1",
+    "sha256": "e91474e8e2ee0af54cb42104a0616625f678479a91c4a2bcbd2284352d78b57d",
+    "hex": "6172FF"
+  },
+  "si-git.svg": {
+    "url": "https://registry.npmjs.org/simple-icons/-/simple-icons-16.41.0.tgz",
+    "archiveMember": "package/icons/git.svg",
+    "archiveSha256": "1c3449241d3069e6cdb778f64477ac7e4ebc5fff3e315a46b06d5386eceb42c1",
+    "sha256": "95724d436215d483de82288610c3c144854138f49945424697fcdf8be66e17d6",
+    "hex": "F03C2E"
+  },
+  "si-neovim.svg": {
+    "url": "https://registry.npmjs.org/simple-icons/-/simple-icons-16.41.0.tgz",
+    "archiveMember": "package/icons/neovim.svg",
+    "archiveSha256": "1c3449241d3069e6cdb778f64477ac7e4ebc5fff3e315a46b06d5386eceb42c1",
+    "sha256": "b82225d459a28530dfdabb93b78bee75e1cf070feebfee70fd393266710e6b04",
+    "hex": "57A143"
+  },
+  "si-zsh.svg": {
+    "url": "https://registry.npmjs.org/simple-icons/-/simple-icons-16.41.0.tgz",
+    "archiveMember": "package/icons/zsh.svg",
+    "archiveSha256": "1c3449241d3069e6cdb778f64477ac7e4ebc5fff3e315a46b06d5386eceb42c1",
+    "sha256": "c0c836eafe90c77964d8db37297332ac2c38e54c85fa873169e5f3ddb1ff2241",
+    "hex": "F15A24"
+  }
+}
