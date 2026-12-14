@@ -1,0 +1,31 @@
+# Only approved artwork belongs in the production repository.
+/assets/banners/*
+!/assets/banners/industrial-landscape.webp
+# Stage 4.1: text-only technology lists; preserve all logo concepts locally.
+/assets/icons/
+
+# Local renders and historical concepts stay on disk.
+/preview/*
+!/preview/README.md
+/node_modules/
+/.cache/
+/tmp/
+/downloads/
+/browser-profile*/
+/playwright-report/
+/test-results/
+*.log
+*.tmp
+*.tgz
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/.vscode/
+/.idea/
+/.npmrc
+/.ssh/
+id_rsa
+id_ed25519

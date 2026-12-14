@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="208" viewBox="0 0 320 208" role="img">
+  <title>Heat carried by water: 2 kg/s × 4.18 kJ/(kg·K) × 15 K = 125.4 kW</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #result text { animation: reveal .4s ease-out backwards }
+      #result text:nth-child(1) { animation-delay: 1s }
+      #result text:nth-child(2) { animation-delay: 2s }
+      #result text:nth-child(3) { animation-delay: 3s }
+    }
+    @keyframes reveal { from { opacity: 0 } to { opacity: 1 } }
+  </style>
+  <rect width="320" height="208" rx="6" fill="#161b22"/>
+  <g font-family="ui-monospace, monospace" font-size="15" fill="#e6edf3">
+    <text x="20" y="28"><tspan fill="#8b949e">$ </tspan>python -q</text>
+    <g fill="#c9d1d9">
+      <text x="20" y="52">&gt;&gt;&gt; flow = 2    # kg/s</text>
+      <text x="20" y="76">&gt;&gt;&gt; cp = 4.18   # kJ/(kg·K)</text>
+      <text x="20" y="100">&gt;&gt;&gt; delta_t = 80 - 65</text>
+    </g>
+    <g id="result">
+      <text x="20" y="128">&gt;&gt;&gt; kw = flow * cp * delta_t</text>
+      <text x="20" y="152">&gt;&gt;&gt; print(f"{kw:.1f} kW")</text>
+      <text x="20" y="188" font-size="20">125.4 kW</text>
+    </g>
+  </g>
+</svg>
